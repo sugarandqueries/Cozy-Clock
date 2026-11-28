@@ -14,7 +14,7 @@ A cozy desk clock for my tablet, with a focus timer, tasks and notes. Lucinda th
 
 ## How it works
 
-It's just one file, `Standalone Clock.html`, with no install and no account. Your tasks, notes and settings save in your own browser, so they stay on your device and never get uploaded anywhere.
+It's just one file, `index.html`, with no install and no account. Your tasks, notes and settings save in your own browser, so they stay on your device and never get uploaded anywhere.
 
 ## Made with
 
